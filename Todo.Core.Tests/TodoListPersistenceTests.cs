@@ -23,7 +23,7 @@ namespace Todo.Core.Tests
 
                 source.Save(path);
 
-                Assert.True(File.Exists(path));
+                Assert.True(File.Exists(path));//jkmm
 
                 var target = new TodoList();
                 target.Load(path);

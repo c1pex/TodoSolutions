@@ -1,10 +1,22 @@
+using System.Text.Json.Serialization;
+
 namespace Todo.Core
 {
     public class TodoItem
     {
-        public Guid Id { get; } = Guid.NewGuid();
-        public string Title { get; private set; }
+        [JsonInclude]
+        public Guid Id { get; private set; } = Guid.NewGuid();
+
+        [JsonInclude]
+        public string Title { get; private set; } = string.Empty;
+
+        [JsonInclude]
         public bool IsDone { get; private set; }
+
+        [JsonConstructor]
+        private TodoItem()
+        {
+        }
 
         public TodoItem(string title)
         {

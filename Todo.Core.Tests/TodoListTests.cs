@@ -9,7 +9,7 @@ namespace Todo.Core.Tests
         [Fact]
         public void Add_IncreasesCount()
         {
-            var list = new TodoList();
+            var list = new TodoList(); // ыоивоы
             list.Add(" task ");
             Assert.Equal(1, list.Count);
             Assert.Equal("task", list.Items.First().Title);

@@ -79,7 +79,7 @@ dotnet pack Todo.Core/Todo.Core.csproj -c Release -o ./artifacts
 1. Откройте **Tools → Options → NuGet Package Manager → Package Sources**.
 2. Добавьте новый источник:
    - **Name**: `GitHubPackages`
-   - **Source**: `https://nuget.pkg.github.com/<OWNER>/index.json`
+   - **Source**: `https://nuget.pkg.github.com/c1pex/index.json`
 3. При установке пакета (для приватного репозитория) укажите:
    - **Username**: ваш логин GitHub (`GITHUB_ACTOR`);
    - **Password**: Personal Access Token (PAT) с правом `read:packages`.
@@ -88,7 +88,7 @@ dotnet pack Todo.Core/Todo.Core.csproj -c Release -o ./artifacts
 ### Вариант 2: через .NET CLI
 
 ```bash
-dotnet nuget add source "https://nuget.pkg.github.com/<OWNER>/index.json" \
+dotnet nuget add source "https://nuget.pkg.github.com/c1pex/index.json" \
   --name github \
   --username <GITHUB_USERNAME> \
   --password <GITHUB_PAT> \
@@ -107,8 +107,8 @@ dotnet add package Todo.Core --version 0.2.0 --source github
    - запускается через `workflow_run` только после **успешного** завершения `CI / Build & Test` на `push` в ветку `main`;
    - собирает пакет `Todo.Core` (`.nupkg`) и публикует его в GitHub Packages с помощью `secrets.GITHUB_TOKEN` и флага `--skip-duplicate`.
 
-## Ссылки (заполнить после публикации на GitHub)
+## Ссылки
 
-- Репозиторий: `https://github.com/<OWNER>/<REPO>`
-- GitHub Actions: `https://github.com/<OWNER>/<REPO>/actions`
-- GitHub Packages: `https://github.com/<OWNER>/<REPO>/packages`
+- Репозиторий: https://github.com/c1pex/TodoSolutions
+- GitHub Actions: https://github.com/c1pex/TodoSolutions/actions
+- GitHub Packages: https://github.com/c1pex/TodoSolutions/packages

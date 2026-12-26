@@ -7,9 +7,10 @@
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <PackageId>Todo.Core</PackageId>
     <Version>0.2.0</Version>
-    <Authors>utos199</Authors>
+    <Authors>c1pex</Authors>
     <Company>io.natk</Company>
     <Description>Simple Todo core library (for practice)</Description>
+    <RepositoryUrl>https://github.com/c1pex/TodoSolutions</RepositoryUrl>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
   </PropertyGroup>
 

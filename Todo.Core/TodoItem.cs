@@ -1,0 +1,34 @@
+namespace Todo.Core
+{
+    public class TodoItem
+    {
+        public Guid Id { get; } = Guid.NewGuid();
+        public string Title { get; private set; }
+        public bool IsDone { get; private set; }
+
+        public TodoItem(string title)
+        {
+            ArgumentNullException.ThrowIfNull(title);
+            if (string.IsNullOrWhiteSpace(title))
+            {
+                throw new ArgumentException("Title required", nameof(title));
+            }
+
+            Title = title.Trim();
+        }
+
+        public void MarkDone() => IsDone = true;
+
+        public void MarkUndone() => IsDone = false;
+
+        public void Rename(string newTitle)
+        {
+            if (string.IsNullOrWhiteSpace(newTitle))
+            {
+                throw new ArgumentException("Title required", nameof(newTitle));
+            }
+
+            Title = newTitle.Trim();
+        }
+    }
+}

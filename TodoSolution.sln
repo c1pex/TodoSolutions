@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Todo.Core", "Todo.Core\Todo.Core.csproj", "{CFEF88DD-2142-42D9-8D20-07BA83823DAF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Todo.Core.Tests", "Todo.Core.Tests\Todo.Core.Tests.csproj", "{20738BEB-E38E-4E9E-84A1-227C43FC561A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{CFEF88DD-2142-42D9-8D20-07BA83823DAF}.Release|x64.Build.0 = Release|Any CPU
 		{CFEF88DD-2142-42D9-8D20-07BA83823DAF}.Release|x86.ActiveCfg = Release|Any CPU
 		{CFEF88DD-2142-42D9-8D20-07BA83823DAF}.Release|x86.Build.0 = Release|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Debug|x64.Build.0 = Debug|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Debug|x86.Build.0 = Debug|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Release|x64.ActiveCfg = Release|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Release|x64.Build.0 = Release|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Release|x86.ActiveCfg = Release|Any CPU
+		{20738BEB-E38E-4E9E-84A1-227C43FC561A}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

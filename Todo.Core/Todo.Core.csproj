@@ -11,6 +11,7 @@
     <Company>io.natk</Company>
     <Description>Simple Todo core library (for practice)</Description>
     <RepositoryUrl>https://github.com/c1pex/TodoSolutions</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
   </PropertyGroup>
 
